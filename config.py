@@ -1,0 +1,53 @@
+"""
+游戏配置文件
+定义所有游戏常量：窗口大小、速度、颜色等
+"""
+
+# 窗口设置
+WINDOW_WIDTH = 800
+WINDOW_HEIGHT = 600
+FPS = 60
+
+# 坦克设置
+TANK_WIDTH = 40
+TANK_HEIGHT = 40
+TANK_SPEED = 60  # 像素/秒
+
+# 子弹设置
+BULLET_RADIUS = 5
+BULLET_SPEED = 300  # 像素/秒
+BULLET_COOLDOWN = 0.5  # 秒
+
+# 墙体设置
+WALL_SIZE = 40  # 墙体大小（正方形）
+
+# 游戏规则
+SCORE_HIT = 10  # 击中得分
+SCORE_HIT_BY = -5  # 被击中扣分
+WIN_SCORE = 50  # 获胜分数
+RESPAWN_TIME = 3.0  # 重生时间（秒）
+
+# 颜色定义
+COLOR_BLACK = (0, 0, 0)
+COLOR_WHITE = (255, 255, 255)
+COLOR_RED = (255, 0, 0)
+COLOR_BLUE = (0, 100, 255)
+COLOR_YELLOW = (255, 255, 0)
+COLOR_GRAY = (128, 128, 128)
+COLOR_DARK_GREEN = (0, 100, 0)
+COLOR_LIGHT_GREEN = (0, 150, 0)
+COLOR_ORANGE = (255, 165, 0)
+
+# 玩家1颜色（红色）
+PLAYER1_COLOR = COLOR_RED
+# 玩家2颜色（蓝色）
+PLAYER2_COLOR = COLOR_BLUE
+
+# 墙体颜色
+WALL_COLOR = COLOR_YELLOW  # 普通墙（可破坏）
+IRON_WALL_COLOR = COLOR_GRAY  # 铁墙（不可破坏）
+
+# 背景颜色
+BG_COLOR = COLOR_DARK_GREEN
+GRID_COLOR = COLOR_LIGHT_GREEN
+
